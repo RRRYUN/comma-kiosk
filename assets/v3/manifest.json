@@ -1,0 +1,512 @@
+[
+ {
+  "file": "app-landing-greeting.webp",
+  "node": "2206:9345",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "앱 첫 화면 대화형 인사(오늘 기분은 어때요? / 상당히 좋아.)",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-home-resource-detail.webp",
+  "node": "2219:10295",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "앱 홈: 그라데이션 배경 위 신체 자원 부족 안내 카드와 회복 활동 살펴보기 버튼",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-home-status.webp",
+  "node": "2169:7223",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "앱 홈: 신체·정서·여가·관계 4가지 회복 자원 잔량(%)과 '지금 필요한 회복 행동 추천받기'",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-home-balanced.webp",
+  "node": "2169:6729",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "앱 홈(균형 상태): 자원 잔량 + 추천·친구 제안·챌린지·따라해보기 카드",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-recover-recommend.webp",
+  "node": "2169:8688",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "회복 탭: 지금 필요한 회복 추천 카드(나를 위해 직접 요리해 먹기), 아래로 당겨 시작",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-recover-result.webp",
+  "node": "2169:8906",
+  "width": 1206,
+  "height": 3186,
+  "category": "app",
+  "desc": "회복 완료 결과: 이번 회복으로 채워진 자원(신체·정서)과 회복 내역(세로로 긴 화면)",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-memory-today.webp",
+  "node": "2169:7774",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "메모리 탭: 오늘 하루 실천한 회복활동 사진 카드 모음",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-memory-map.webp",
+  "node": "2169:8398",
+  "width": 1206,
+  "height": 2997,
+  "category": "app",
+  "desc": "회복자원 맵: 지도 위 사진 핀과 친구 기록 카드(산책하며 길고양이 찍기)",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-community-challenge.webp",
+  "node": "2169:15886",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "커뮤니티 챌린지: 지금 많이 참여 중인 회복 챌린지 사진 카드(길고양이 찍기·드라이브)",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-schedule-calendar.webp",
+  "node": "2169:3459",
+  "width": 1206,
+  "height": 3261,
+  "category": "app",
+  "desc": "스케줄 탭: 월간 캘린더와 오늘 일정, 일정 사이 15분 회복 제안 팝업",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "app-community-feed.webp",
+  "node": "2169:9719",
+  "width": 1196,
+  "height": 2600,
+  "category": "app",
+  "desc": "커뮤니티 연결: 친구 프로필과 친구들의 회복 기록 사진 피드",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-clock-idle.webp",
+  "node": "4634:48512",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 대기 화면: 10:09 시계 + COMMA 심볼, 청록 물결 배경",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-resource-gauge.webp",
+  "node": "4642:16592",
+  "width": 1143,
+  "height": 1204,
+  "category": "pui",
+  "desc": "Core 회복 자원 잔량 화면: 신체·정서·여가·관계 4개 원형 게이지(최종본)",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-resource-prompt-body.webp",
+  "node": "4634:48318",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 회복 제안: 신체 자원 심볼(빛나는 링) + 수집하기 버튼",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-resource-prompt-mind.webp",
+  "node": "4634:48339",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 회복 제안: 정서 자원 심볼 + 수집하기 버튼",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-resource-prompt-leisure.webp",
+  "node": "4634:48355",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 회복 제안: 여가 자원 심볼 + 수집하기 버튼",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-resource-prompt-relation.webp",
+  "node": "4634:48378",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 회복 제안: 관계 자원 심볼 + 수집하기 버튼",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-collect-today-mind.webp",
+  "node": "4635:51483",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core: '오늘은 다음 회복 자원들을 수집해볼까요?' 정서 자원 안내",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-recovery-complete.webp",
+  "node": "4629:47438",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 회복 완료: 친구 셀카 사진 + '친구와 피크닉 가기' 기록",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-camera-capture.webp",
+  "node": "4629:47532",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 카메라: 촬영 직후 친구 셀카 미리보기 + 다시 찍기/저장",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-menu.webp",
+  "node": "4633:47595",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 메뉴: 카메라·갤러리·회복 탐색 원형 스크롤 리스트",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-resource-now-mind.webp",
+  "node": "4423:34844",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core: '지금은 정서 자원을 채워볼 때예요' 정서 심볼 안내",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-app-handoff.webp",
+  "node": "4635:51357",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core: '회복 활동을 더 자세히 안내받아 보세요' 나중에/앱으로 연결",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-resource-select.webp",
+  "node": "4629:46606",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core: '어떤 자원을 모았나요?' 4가지 자원 선택 후 저장",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "pui-clock-pastel.webp",
+  "node": "4634:48554",
+  "width": 1125,
+  "height": 1208,
+  "category": "pui",
+  "desc": "Core 대기 화면: 파스텔 그라데이션 배경 시계(10:09)",
+  "baked_text": true,
+  "bg": "transparent"
+ },
+ {
+  "file": "dot-teal-34view.webp",
+  "node": "3648:5091",
+  "width": 2200,
+  "height": 1507,
+  "category": "product",
+  "desc": "DOT 민트(정서) 3/4 뷰 스튜디오 렌더 — Core+Dock, 화면 꺼짐, 흰 배경",
+  "baked_text": false,
+  "bg": "white"
+ },
+ {
+  "file": "dot-teal-core-closeup.webp",
+  "node": "3648:5091",
+  "width": 2200,
+  "height": 1507,
+  "category": "product",
+  "desc": "DOT Core 클로즈업 — 크롬 베젤과 민트 링, 원형 블랙 디스플레이",
+  "baked_text": false,
+  "bg": "white"
+ },
+ {
+  "file": "dot-lineup-light.webp",
+  "node": "3634:36667",
+  "width": 2200,
+  "height": 1838,
+  "category": "product",
+  "desc": "DOT 4색 라인업(퍼플·블루·민트·라임), 각 자원 심볼이 켜진 밝은 배경 렌더",
+  "baked_text": false,
+  "bg": "light"
+ },
+ {
+  "file": "mount-watch-keyring-closeup.webp",
+  "node": "3634:36667",
+  "width": 2200,
+  "height": 1298,
+  "category": "product",
+  "desc": "Mount 클로즈업: 민트 워치 스트랩 Core(정서 심볼)와 블루 키링 Core(여가 심볼)",
+  "baked_text": false,
+  "bg": "light"
+ },
+ {
+  "file": "dot-pair-blue-teal.webp",
+  "node": "4652:19114",
+  "width": 2200,
+  "height": 2195,
+  "category": "product",
+  "desc": "DOT 블루·민트 2대 정면 렌더(배경 투명, 화면 꺼짐)",
+  "baked_text": false,
+  "bg": "transparent"
+ },
+ {
+  "file": "mount-watch-clay.webp",
+  "node": "4652:19114",
+  "width": 1804,
+  "height": 1370,
+  "category": "product",
+  "desc": "Mount 워치 스트랩 형태 화이트 클레이 렌더",
+  "baked_text": false,
+  "bg": "white"
+ },
+ {
+  "file": "mount-keyring-clay.webp",
+  "node": "4652:19114",
+  "width": 1894,
+  "height": 1594,
+  "category": "product",
+  "desc": "Mount 키링(고리+체인) 화이트 클레이 렌더 클로즈업",
+  "baked_text": false,
+  "bg": "white"
+ },
+ {
+  "file": "mount-clip-clay.webp",
+  "node": "4652:19114",
+  "width": 1702,
+  "height": 1452,
+  "category": "product",
+  "desc": "Mount 클립(옷·가방용) 측면 화이트 클레이 렌더",
+  "baked_text": false,
+  "bg": "white"
+ },
+ {
+  "file": "dot-core-detach-hand.webp",
+  "node": "4642:25919",
+  "width": 2200,
+  "height": 1239,
+  "category": "product",
+  "desc": "손으로 Core를 Dock에서 분리해 드는 장면 — 민트 Dock, 흰 배경",
+  "baked_text": false,
+  "bg": "white"
+ },
+ {
+  "file": "banner-hanging-girl-1.webp",
+  "node": "4417:13513",
+  "width": 1046,
+  "height": 2600,
+  "category": "exhibition",
+  "desc": "세로형 행잉 배너 1: 초원에서 팔을 뻗는 여성(청바지) + COMMA 로고·슬로건",
+  "baked_text": true,
+  "bg": "photo"
+ },
+ {
+  "file": "banner-hanging-girl-2.webp",
+  "node": "4417:13514",
+  "width": 1046,
+  "height": 2600,
+  "category": "exhibition",
+  "desc": "세로형 행잉 배너 2: 초원에서 하늘을 향해 팔을 뻗는 여성(흰 셔츠) + COMMA 로고·슬로건",
+  "baked_text": true,
+  "bg": "photo"
+ },
+ {
+  "file": "banner-hanging-mount.webp",
+  "node": "4543:13968",
+  "width": 1775,
+  "height": 2200,
+  "category": "exhibition",
+  "desc": "2폭 행잉 배너: 민트 워치 스트랩 + 블루 키링 Mount 클로즈업, COMMA 로고",
+  "baked_text": true,
+  "bg": "light"
+ },
+ {
+  "file": "dot-teal-front-cutout.webp",
+  "node": "4542:13501",
+  "width": 1311,
+  "height": 2600,
+  "category": "product",
+  "desc": "DOT 민트 정면 컷아웃(배경 투명, 세로로 긴 행잉 배너용 소스)",
+  "baked_text": false,
+  "bg": "transparent"
+ },
+ {
+  "file": "card-emotional.webp",
+  "node": "4638:13760",
+  "width": 1176,
+  "height": 1885,
+  "category": "brand",
+  "desc": "회복 자원 비주얼 카드 — 정서(EMOTIONAL): 민트·하늘색 3D 루프 심볼",
+  "baked_text": true,
+  "bg": "white"
+ },
+ {
+  "file": "card-physical.webp",
+  "node": "4638:13760",
+  "width": 1176,
+  "height": 1885,
+  "category": "brand",
+  "desc": "회복 자원 비주얼 카드 — 신체(PHYSICAL): 겹쳐진 링 3D 심볼",
+  "baked_text": true,
+  "bg": "white"
+ },
+ {
+  "file": "card-recreational.webp",
+  "node": "4638:13760",
+  "width": 1176,
+  "height": 1885,
+  "category": "brand",
+  "desc": "회복 자원 비주얼 카드 — 여가(RECREATIONAL): 궤도 링 3D 심볼",
+  "baked_text": true,
+  "bg": "white"
+ },
+ {
+  "file": "card-emotional-cyan.webp",
+  "node": "4417:13497",
+  "width": 1176,
+  "height": 1885,
+  "category": "brand",
+  "desc": "정서 카드 시안(풀블리드 시안 배경, EMOTIONAL + COMMA 로고)",
+  "baked_text": true,
+  "bg": "light"
+ },
+ {
+  "file": "card-emotional-white.webp",
+  "node": "4417:13497",
+  "width": 1176,
+  "height": 1885,
+  "category": "brand",
+  "desc": "정서 카드 시안(흰 배경, 하늘색 정서 심볼 + COMMA 로고)",
+  "baked_text": true,
+  "bg": "white"
+ },
+ {
+  "file": "scene-riverside-friends.webp",
+  "node": "4642:23222",
+  "width": 2200,
+  "height": 1238,
+  "category": "scenario",
+  "desc": "한강변 잔디에서 피크닉하며 대화하는 세 친구 — 브랜드필름 SCENE 8 '작은 회복 행동'",
+  "baked_text": false,
+  "bg": "photo"
+ },
+ {
+  "file": "dot-lineup-pedestal.webp",
+  "node": "4423:33754",
+  "width": 1608,
+  "height": 1198,
+  "category": "product",
+  "desc": "DOT 4색이 컬러 블록 받침대(블루·퍼플·민트·라임) 위에 선 라인업, 각 화면에 자원 심볼",
+  "baked_text": false,
+  "bg": "photo"
+ },
+ {
+  "file": "dot-teal-desk-closeup.webp",
+  "node": "4423:33711",
+  "width": 2200,
+  "height": 1720,
+  "category": "lifestyle",
+  "desc": "햇빛 드는 책상 위 민트 DOT 클로즈업(화면에 회복 안내 UI) — 기존 dot-desk의 고해상도 근접 버전",
+  "baked_text": true,
+  "bg": "photo"
+ },
+ {
+  "file": "dot-trio-gallery-screen.webp",
+  "node": "4653:75474",
+  "width": 2200,
+  "height": 1069,
+  "category": "product",
+  "desc": "DOT 퍼플·블루·민트 3대 클로즈업, 민트 Core 화면에 '회복 기록으로 남길까요?' 갤러리 UI",
+  "baked_text": true,
+  "bg": "light"
+ },
+ {
+  "file": "dot-purple-gauge-screen.webp",
+  "node": "4653:75922",
+  "width": 2200,
+  "height": 1320,
+  "category": "product",
+  "desc": "퍼플 DOT Core 화면에 회복 자원 4분할 게이지, 옆 블루 DOT에 '오늘은 다음 회복 자원들을 수집해볼까요?'",
+  "baked_text": true,
+  "bg": "light"
+ },
+ {
+  "file": "booth-render-final.webp",
+  "node": "4682:35096",
+  "width": 1414,
+  "height": 1266,
+  "category": "exhibition",
+  "desc": "오프라인 전시 부스 3D 시각화(최종): 흰 부스, 행잉 배너, iMac 브랜드필름, DOT 진열, 포스터",
+  "baked_text": true,
+  "bg": "light"
+ },
+ {
+  "file": "booth-concept-sketch.webp",
+  "node": "3747:4915",
+  "width": 1537,
+  "height": 1023,
+  "category": "exhibition",
+  "desc": "오프라인 전시 구성 스케치(초기안): 세로 배너 2종, iMac, DOT·카드 진열 테이블, 포스터 2종",
+  "baked_text": true,
+  "bg": "white"
+ },
+ {
+  "file": "symbol-emotional-3d.webp",
+  "node": "4227:18463",
+  "width": 798,
+  "height": 734,
+  "category": "brand",
+  "desc": "정서 자원 심볼 3D 글로시 그래픽(민트·하늘 그라데이션, 배경 투명)",
+  "baked_text": false,
+  "bg": "transparent"
+ }
+]
